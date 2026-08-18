@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employee Bonus Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">BonusCalc</div>
+  <p>Annual Performance & Bonus System</p>
+</header>
+<main class="container">
+  <div class="title">
+    <h1>Employee Bonus Calculator</h1>
+    <p>Enter scores for five performance areas to compute the annual bonus tier.</p>
+  </div>
+
+  <div class="card">
+    <h2>Employee Information</h2>
+    <div class="emp-info">
+      <div>
+        <label for="empName">Employee Name</label>
+        <input type="text" id="empName" placeholder="Enter employee name">
+      </div>
+      <div>
+        <label for="empId">Employee ID</label>
+        <input type="text" id="empId" placeholder="Enter employee ID">
+      </div>
+    </div>
+
+    <h2>Performance Scores (out of 100)</h2>
+    <div class="subjects">
+      <div class="subject">
+        <label for="score1">Productivity</label>
+        <input type="number" id="score1" min="0" max="100" placeholder="0 - 100">
+      </div>
+      <div class="subject">
+        <label for="score2">Quality of Work</label>
+        <input type="number" id="score2" min="0" max="100" placeholder="0 - 100">
+      </div>
+      <div class="subject">
+        <label for="score3">Teamwork</label>
+        <input type="number" id="score3" min="0" max="100" placeholder="0 - 100">
+      </div>
+      <div class="subject">
+        <label for="score4">Punctuality</label>
+        <input type="number" id="score4" min="0" max="100" placeholder="0 - 100">
+      </div>
+      <div class="subject">
+        <label for="score5">Client Feedback</label>
+        <input type="number" id="score5" min="0" max="100" placeholder="0 - 100">
+      </div>
+    </div>
+
+    <div id="error"></div>
+    <div class="buttons">
+      <button onclick="calculateBonus()">Calculate Bonus</button>
+      <button class="reset" onclick="resetForm()">Reset</button>
+    </div>
+  </div>
+
+  <div class="result-card" id="result">
+    <h2>Bonus Summary</h2>
+    <div class="emp-result">
+      <p>Employee: <strong id="resultName">-</strong></p>
+      <p>ID: <strong id="resultId">-</strong></p>
+    </div>
+    <div class="result-container">
+      <div class="result-box">
+        <span>Total Score</span>
+        <strong id="total">0</strong>
+        <small>/ 500</small>
+      </div>
+      <div class="result-box">
+        <span>Average</span>
+        <strong id="average">0</strong>
+        <small>%</small>
+      </div>
+      <div class="result-box">
+        <span>Performance Tier</span>
+        <strong id="tier">-</strong>
+      </div>
+      <div class="result-box status-box">
+        <span>Bonus Eligible</span>
+        <strong id="status">-</strong>
+      </div>
+    </div>
+    <div class="bonus-amount">
+      Estimated Bonus: <strong id="bonusAmount">&#8377;0</strong>
+    </div>
+  </div>
+</main>
+<footer>
+  <p>Employee Bonus Calculator | JavaScript Application</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

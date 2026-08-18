@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Understanding the World Wide Web</title>
+<style>
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background-color: #fbfbfb;
+  color: #222;
+}
+.wrapper { max-width: 900px; margin: auto; padding: 30px; }
+h1 {
+  color: #ffffff;
+  background-color: #0b6e4f;
+  text-align: center;
+  padding: 22px;
+  margin: 0 0 20px 0;
+  border-radius: 0 0 10px 10px;
+}
+h2 {
+  color: #0b6e4f;
+  border-bottom: 3px solid #f2a541;
+  padding-bottom: 6px;
+}
+.box {
+  border: 2px dashed #f2a541;
+  background-color: #fff8ec;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 15px 0;
+  text-align: center;
+  font-weight: bold;
+}
+table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+th, td { border: 1px solid #ccc; padding: 10px; }
+th { background-color: #0b6e4f; color: white; }
+tr:nth-child(even) { background-color: #f4f4f4; }
+</style>
+</head>
+<body>
+<h1>Understanding the World Wide Web</h1>
+<div class="wrapper">
+
+<h2>1. What is the Internet?</h2>
+<p>The Internet is a global system of interconnected networks that lets devices anywhere exchange data.
+It forms the backbone that services like the Web, email, and streaming run on top of.</p>
+<div class="box">Laptop → ISP Network → Internet Backbone → Data Center</div>
+<p>Common everyday uses include:</p>
+<ul>
+  <li>Web Browsing</li>
+  <li>Instant Messaging</li>
+  <li>File Sharing</li>
+  <li>Online Banking</li>
+  <li>Streaming Media</li>
+</ul>
+
+<h2>2. Networking Basics</h2>
+<p>A network links two or more devices so they can exchange data.</p>
+<h3>Key Terms</h3>
+<ul>
+  <li><b>Host:</b> Any device that can send or receive data on a network.</li>
+  <li><b>IP Address:</b> A unique number that identifies a device on a network.</li>
+  <li><b>Gateway:</b> A device that links one network to another.</li>
+  <li><b>Hub/Switch:</b> Connects multiple devices within a single network.</li>
+  <li><b>Protocol:</b> An agreed-upon set of rules for exchanging data (e.g. TCP/IP).</li>
+</ul>
+<div class="box">Laptop → Switch → Gateway → Internet → Remote Server</div>
+
+<h2>3. Anatomy of a URL</h2>
+<p><b>URL</b> (Uniform Resource Locator) is the web address used to locate a resource online.</p>
+<div class="box">https://blog.techmine.dev/articles/networking-101</div>
+<ul>
+  <li><b>https:</b> Protocol (secure hypertext transfer)</li>
+  <li><b>blog:</b> Subdomain</li>
+  <li><b>techmine.dev:</b> Domain name</li>
+  <li><b>/articles/networking-101:</b> Path to the resource</li>
+</ul>
+
+<h2>4. Domain Names</h2>
+<p>A domain name gives a website a memorable name instead of a numeric IP address.</p>
+<div class="box">www.opencampus.edu</div>
+<ul>
+  <li><b>www</b> — Subdomain</li>
+  <li><b>opencampus</b> — Registered name</li>
+  <li><b>.edu</b> — Top-level domain</li>
+</ul>
+<h3>Common Top-Level Domains</h3>
+<table>
+<tr><th>Extension</th><th>Typically Used By</th></tr>
+<tr><td>.com</td><td>Commercial / business sites</td></tr>
+<tr><td>.edu</td><td>Educational institutions</td></tr>
+<tr><td>.gov</td><td>Government bodies</td></tr>
+<tr><td>.org</td><td>Non-profits and organizations</td></tr>
+<tr><td>.dev</td><td>Developer / tech projects</td></tr>
+</table>
+
+<h2>5. Browsers and Servers</h2>
+<h3>Web Browser</h3>
+<p>An application that requests and renders web pages for the user — e.g. Chrome, Firefox, Edge, Safari.</p>
+<h3>Web Server</h3>
+<p>A machine (and software) that stores site files and responds to browser requests — e.g. Apache, Nginx, Caddy.</p>
+<div class="box">Browser --request--&gt; Server<br>Server --response--&gt; Browser</div>
+
+<h2>6. How a Page Loads</h2>
+<ol>
+  <li>User types a URL or clicks a link.</li>
+  <li>Browser asks a DNS resolver for the matching IP address.</li>
+  <li>Browser opens a connection to that server's IP.</li>
+  <li>Browser sends an HTTP request for the page.</li>
+  <li>Server locates the requested file and prepares a response.</li>
+  <li>Server sends the page data back to the browser.</li>
+  <li>Browser renders the HTML, CSS, and JavaScript on screen.</li>
+</ol>
+<div class="box">User → Browser → DNS Lookup → Server → Response → Rendered Page</div>
+
+<h2>7. Client-Side vs Server-Side Scripting</h2>
+<table>
+<tr><th>Aspect</th><th>Client-Side</th><th>Server-Side</th></tr>
+<tr><td>Executes on</td><td>The visitor's browser</td><td>The hosting server</td></tr>
+<tr><td>Typical language</td><td>JavaScript</td><td>Node.js, PHP, Python</td></tr>
+<tr><td>Best for</td><td>Interactivity & UI updates</td><td>Business logic & data storage</td></tr>
+<tr><td>Talks to a database?</td><td>Rarely, directly</td><td>Yes, typically</td></tr>
+<tr><td>Sample use</td><td>Live form validation</td><td>Checking login credentials</td></tr>
+</table>
+<div class="box">
+Client-Side: Visitor → Browser → JS Engine → Instant Feedback<br><br>
+Server-Side: Visitor → Browser → Server → Database → Rendered Result
+</div>
+
+<h2>Wrap-up</h2>
+<p>The Internet, browsers, servers, domain names and scripting layers all work together so a person
+typing an address ends up looking at a finished web page within a second or two.</p>
+</div>
+</body>
+</html>
